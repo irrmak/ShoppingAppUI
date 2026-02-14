@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shopping Mockup</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <span class="brand__logo">🛒</span>
+        <div>
+          <div class="brand__title">Shopping Mockup</div>
+          <div class="brand__subtitle">HTML • CSS • JavaScript</div>
+        </div>
+      </div>
+
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="Search products (e.g., headphones)" aria-label="Search products" />
+      </div>
+
+      <button id="clearCartBtn" class="btn btn--ghost" type="button" title="Clear cart">
+        Clear cart
+      </button>
+    </div>
+  </header>
+
+  <main class="container grid">
+    <section class="panel">
+      <div class="panel__header">
+        <h2>Products</h2>
+        <div class="muted" id="productCount"></div>
+      </div>
+
+      <div id="productGrid" class="product-grid" aria-live="polite"></div>
+    </section>
+
+    <aside class="panel panel--sticky">
+      <div class="panel__header">
+        <h2>Cart</h2>
+        <span class="pill" id="cartItemsPill">0 items</span>
+      </div>
+
+      <div id="cartEmpty" class="empty">
+        <div class="empty__icon">📦</div>
+        <div class="empty__title">Your cart is empty</div>
+        <div class="empty__text">Add a product from the left to get started.</div>
+      </div>
+
+      <div id="cartList" class="cart-list" hidden></div>
+
+      <div class="summary">
+        <div class="row">
+          <span>Subtotal</span>
+          <strong id="subtotalText">₺0</strong>
+        </div>
+        <div class="row">
+          <span>Shipping</span>
+          <strong id="shippingText">₺0</strong>
+        </div>
+        <div class="row row--total">
+          <span>Total</span>
+          <strong id="totalText">₺0</strong>
+        </div>
+
+        <button id="checkoutBtn" class="btn btn--primary" type="button">
+          Proceed to checkout
+        </button>
+        <div class="muted small" id="checkoutNote"></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer container">
+    <span class="muted small">This is a mock UI — no real payment/service integration.</span>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
